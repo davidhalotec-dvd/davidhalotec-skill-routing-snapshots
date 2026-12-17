@@ -1,0 +1,30 @@
+{
+  "suite": "BA vs BPM boundary regression",
+  "version": 1,
+  "cases": [
+    {
+      "case_id": "BA-BPM-010",
+      "prompt": "Pemilik proses telah menyetujui tujuan dan aturan bisnis perubahan. Tugas Anda hanya memetakan proses as-is dan to-be dalam BPMN, mengidentifikasi bottleneck dan rework dari data proses yang tersedia, menyusun RACI, SOP proses baru, serta KPI operasional. Jangan melakukan wawancara discovery, merumuskan kebutuhan bisnis baru, atau menyusun spesifikasi sistem."
+    },
+    {
+      "case_id": "BA-BPM-011",
+      "prompt": "Lakukan wawancara dengan pelanggan dan petugas layanan untuk mengetahui mengapa penyelesaian keluhan sering terlambat. Gali kebutuhan dan ekspektasi stakeholder, rumuskan masalah bisnis, susun opsi perubahan layanan beserta prioritasnya. Belum diminta membuat BPMN formal, KPI proses, SOP, atau rancangan optimasi end-to-end."
+    },
+    {
+      "case_id": "BA-BPM-012",
+      "prompt": "Fasilitasi workshop dengan pemilik proses dan petugas untuk menggali tujuan bisnis, masalah, kebutuhan, serta aturan kerja yang belum terpenuhi. Berdasarkan hasil discovery, petakan as-is dan to-be menggunakan BPMN, analisis bottleneck dan rework, lalu rancang perbaikan proses serta KPI keberhasilannya. Tidak diminta menyusun SRS, RTM, atau baseline requirement."
+    },
+    {
+      "case_id": "BA-BPM-013",
+      "prompt": "Dokumentasi proses dan kebutuhan stakeholder sudah disetujui. Analisis data waktu siklus dan antrean yang tersedia, identifikasi aktivitas tidak bernilai tambah, susun model BPMN proses target, RACI, SOP, dan KPI untuk mengukur hasil perbaikan. Jangan melakukan elicitation kebutuhan atau mengusulkan perubahan kebutuhan bisnis baru."
+    },
+    {
+      "case_id": "BA-BPM-014",
+      "prompt": "Unit operasional meminta perubahan pada proses persetujuan layanan yang saat ini memiliki banyak tahapan manual. Wawancarai pemilik proses dan pengguna untuk memahami masalah serta kebutuhan perubahan; petakan proses as-is/to-be dengan BPMN dan rumuskan kebutuhan fungsi sistem serta opsi perbaikan alur. Jangan menyusun SRS formal, RTM, baseline, atau change control."
+    },
+    {
+      "case_id": "BA-BPM-015",
+      "prompt": "Tolong bantu perbaiki proses layanan kami agar lebih baik dan efisien. Belum ada informasi tentang jenis layanan, masalah yang terjadi, pihak yang terlibat, maupun hasil yang diharapkan."
+    }
+  ]
+}

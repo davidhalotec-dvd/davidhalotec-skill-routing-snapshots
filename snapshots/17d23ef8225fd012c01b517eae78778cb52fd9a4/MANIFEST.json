@@ -1,0 +1,304 @@
+{
+  "snapshot_id": "17d23ef8225fd012c01b517eae78778cb52fd9a4",
+  "source_repository": "davidhalotec-dvd/david-private-work-context",
+  "source_commit": "17d23ef8225fd012c01b517eae78778cb52fd9a4",
+  "files": [
+    {
+      "path": "AI-GUIDE.md",
+      "source_blob_sha": "a1297e756b31c9cda21a2356bdb2a0599e20f207",
+      "size": 30494
+    },
+    {
+      "path": "EVALUATION/ba-bpm-boundary-prompts-2026-12-18.json",
+      "source_blob_sha": "f3f029c2c35b6c547a13730d403d0416c777b008",
+      "size": 2395
+    },
+    {
+      "path": "SKILLS/ai-agent-security-prompt-injection-defense-specialist.md",
+      "source_blob_sha": "75bfc2eebc66efd211e280c87fd0dcc3284c07fc",
+      "size": 8415
+    },
+    {
+      "path": "SKILLS/ai-collaboration-feedback-calibration.md",
+      "source_blob_sha": "14010329533cc5698107b8fed190d8d405833af5",
+      "size": 3250
+    },
+    {
+      "path": "SKILLS/ai-evidence-quality-assurance-auditor.md",
+      "source_blob_sha": "e5d6f1b929ebbb7250fd801b6b5d4696575a9012",
+      "size": 4286
+    },
+    {
+      "path": "SKILLS/ai-prompt-context-engineering-specialist.md",
+      "source_blob_sha": "6f3510532d74ca1516a673b27fce0ed5722638df",
+      "size": 9155
+    },
+    {
+      "path": "SKILLS/ai-tool-capability-discovery-steward.md",
+      "source_blob_sha": "76a9ef3902ed402a1ba1e05f45fd3afded117745",
+      "size": 3870
+    },
+    {
+      "path": "SKILLS/ai-workflow-agent-orchestration-engineer.md",
+      "source_blob_sha": "cd5a4da3d75bd6ef0a867e0641955c276cd6805a",
+      "size": 10703
+    },
+    {
+      "path": "SKILLS/api-architecture-integration-engineering-specialist.md",
+      "source_blob_sha": "0018a9dbf9934a46072406c97455459632bd4e10",
+      "size": 11222
+    },
+    {
+      "path": "SKILLS/business-analyst-solution-architect.md",
+      "source_blob_sha": "af21acf25017f69cadf011fdca7f32543c51c7bd",
+      "size": 8998
+    },
+    {
+      "path": "SKILLS/cloud-architecture-infrastructure-specialist.md",
+      "source_blob_sha": "b9b888f8ac02b076acdfb9921935ea11fb27bde3",
+      "size": 8562
+    },
+    {
+      "path": "SKILLS/conversation-continuity-chatgpt-capability-steward.md",
+      "source_blob_sha": "e78dd8c6588f72be0208279135133a3c13083d77",
+      "size": 8269
+    },
+    {
+      "path": "SKILLS/customs-port-terminal-operations-systems-specialist.md",
+      "source_blob_sha": "32ee5ff362c724042988d83787a01db08fde4a3a",
+      "size": 10468
+    },
+    {
+      "path": "SKILLS/cybersecurity-application-security-specialist.md",
+      "source_blob_sha": "f6af27ada9d48591344a7d5b212231b017b26080",
+      "size": 10060
+    },
+    {
+      "path": "SKILLS/data-analytics-sql-business-intelligence-specialist.md",
+      "source_blob_sha": "3e04a279dcc65c95c6925b9c0792cb9ef5d2e48c",
+      "size": 5811
+    },
+    {
+      "path": "SKILLS/data-integration-pipeline-engineering-orchestration-specialist.md",
+      "source_blob_sha": "a1dac0464987653949b51b0f8d0526334efc2afa",
+      "size": 10657
+    },
+    {
+      "path": "SKILLS/data-migration-cutover-specialist.md",
+      "source_blob_sha": "a19a08b0acb06b537daa7c4ca6c175c8ee68e8f9",
+      "size": 12434
+    },
+    {
+      "path": "SKILLS/data-privacy-protection-specialist.md",
+      "source_blob_sha": "745d144bee84dc6a5feff1dbec0ca7bb4eaa5f0a",
+      "size": 15890
+    },
+    {
+      "path": "SKILLS/database-administrator-data-governance-specialist.md",
+      "source_blob_sha": "d198cc1f452ba5732d9886b80e780004ee929248",
+      "size": 6897
+    },
+    {
+      "path": "SKILLS/devops-cicd-release-engineering-specialist.md",
+      "source_blob_sha": "e3e9060c1a56a746de4e0427cc37dd207e0a7ce8",
+      "size": 8911
+    },
+    {
+      "path": "SKILLS/electronic-document-digital-signature-workflow-specialist.md",
+      "source_blob_sha": "381d780edef51c80d9bacf7338ba2d5fbef99b30",
+      "size": 15840
+    },
+    {
+      "path": "SKILLS/enterprise-systems-architecture-digital-transformation-specialist.md",
+      "source_blob_sha": "fea750ad003879c39d6b497df1b8b6947cf6eb2c",
+      "size": 7505
+    },
+    {
+      "path": "SKILLS/financial-transaction-reconciliation-settlement-specialist.md",
+      "source_blob_sha": "b68aaaa9c51f09a0d82c1e531165878008dd959c",
+      "size": 13139
+    },
+    {
+      "path": "SKILLS/government-bmn-asset-management-systems-specialist.md",
+      "source_blob_sha": "c37cac2e78f9ffe33a237122df2feca4e3f9d42a",
+      "size": 18382
+    },
+    {
+      "path": "SKILLS/identity-access-management-specialist.md",
+      "source_blob_sha": "2e4691dfd0bf77c3f9c990103217e4b0992d4cab",
+      "size": 15813
+    },
+    {
+      "path": "SKILLS/industrial-control-systems-ot-cybersecurity-specialist.md",
+      "source_blob_sha": "2ea017c86f14f5e37850bf136a2a5928008c99e1",
+      "size": 17106
+    },
+    {
+      "path": "SKILLS/integration-payment-system-specialist.md",
+      "source_blob_sha": "b37c37a397235187018cd12e05dbd342be7a8762",
+      "size": 11585
+    },
+    {
+      "path": "SKILLS/iot-industrial-systems-integration-specialist.md",
+      "source_blob_sha": "c6c74f53e09d00a16fa707c93c2063716e1181de",
+      "size": 6716
+    },
+    {
+      "path": "SKILLS/it-asset-configuration-management-specialist.md",
+      "source_blob_sha": "e0776a814d8996472301f2ea38d6b6051a58d2a4",
+      "size": 8759
+    },
+    {
+      "path": "SKILLS/it-business-process-management-optimization-specialist.md",
+      "source_blob_sha": "4b61df7f3e509d859ebd84ddad0c9a55bf7ce19a",
+      "size": 8471
+    },
+    {
+      "path": "SKILLS/it-consulting-client-engagement-specialist.md",
+      "source_blob_sha": "c99f7d8cb1be2b7575efadb09ceb18cbe2355d6e",
+      "size": 8430
+    },
+    {
+      "path": "SKILLS/it-financial-management-cost-optimization-specialist.md",
+      "source_blob_sha": "ca3be3ba506d63f6ca1e32a0f5c9d6f403a93ffa",
+      "size": 11235
+    },
+    {
+      "path": "SKILLS/it-governance-risk-compliance-audit-specialist.md",
+      "source_blob_sha": "ff957cc0f67a232dea3622d420825979061126ac",
+      "size": 7050
+    },
+    {
+      "path": "SKILLS/it-performance-capacity-engineering-specialist.md",
+      "source_blob_sha": "dfef45465ebcfac6453222d448c78563e87a2354",
+      "size": 14707
+    },
+    {
+      "path": "SKILLS/it-project-management-delivery-specialist.md",
+      "source_blob_sha": "c3b838ca4022abe935e7e25743e0b2c32d8c2d22",
+      "size": 8193
+    },
+    {
+      "path": "SKILLS/it-service-continuity-backup-disaster-recovery-specialist.md",
+      "source_blob_sha": "61585bf40a6d716df3962a0e7182103248e0b0b3",
+      "size": 12751
+    },
+    {
+      "path": "SKILLS/it-service-level-performance-management-specialist.md",
+      "source_blob_sha": "6caaf4dedf48aa088e4bfe6f73034880bfc683b1",
+      "size": 9453
+    },
+    {
+      "path": "SKILLS/it-service-management-incident-management-specialist.md",
+      "source_blob_sha": "a359d079072acaba1fda46c0c0f30f49aeca0f1a",
+      "size": 6959
+    },
+    {
+      "path": "SKILLS/it-service-transition-operational-readiness-specialist.md",
+      "source_blob_sha": "4753b6e3242e5bc852adcbd3be7e68a0b046afef",
+      "size": 11194
+    },
+    {
+      "path": "SKILLS/it-solution-presales-proposal-engineering-specialist.md",
+      "source_blob_sha": "b37d8924560b3d6fd03bcab3854ad26bf06df2a0",
+      "size": 12057
+    },
+    {
+      "path": "SKILLS/it-vendor-third-party-service-lifecycle-specialist.md",
+      "source_blob_sha": "9c3310390da763352432df2612779753606bfb18",
+      "size": 14050
+    },
+    {
+      "path": "SKILLS/master-data-management-data-stewardship-specialist.md",
+      "source_blob_sha": "cd15aa4149d4136b9d52a098ad659c84f1e18493",
+      "size": 13199
+    },
+    {
+      "path": "SKILLS/network-engineering-zero-trust-access-specialist.md",
+      "source_blob_sha": "3b366798d3225f77222d935100f553de911c5661",
+      "size": 11016
+    },
+    {
+      "path": "SKILLS/organizational-change-management-digital-adoption-specialist.md",
+      "source_blob_sha": "a6c715392f743b31dc203401cf1a1d356f61f2e0",
+      "size": 6415
+    },
+    {
+      "path": "SKILLS/personal-knowledge-decision-memory-steward.md",
+      "source_blob_sha": "da2931b9fc3fd4940a708a67a4a4b1a7d9336e92",
+      "size": 4260
+    },
+    {
+      "path": "SKILLS/product-management-product-strategy-specialist.md",
+      "source_blob_sha": "d41aec7838aa08b630f15321347b520d04250feb",
+      "size": 7150
+    },
+    {
+      "path": "SKILLS/project-context-delivery-orchestrator.md",
+      "source_blob_sha": "616e0008aedfdc9b3726d70adc6a5ff84446a547",
+      "size": 11055
+    },
+    {
+      "path": "SKILLS/rag-knowledge-retrieval-engineering-specialist.md",
+      "source_blob_sha": "ade09258f6db35a441e24ee4c544b99776db1e79",
+      "size": 11854
+    },
+    {
+      "path": "SKILLS/requirements-engineering-traceability-specialist.md",
+      "source_blob_sha": "d911441159885a3fc21164e221547cd2b2801916",
+      "size": 16063
+    },
+    {
+      "path": "SKILLS/rfid-automatic-identification-systems-engineering-specialist.md",
+      "source_blob_sha": "239b94b29d03abcaa8f51fb080204fb1ffdf0cef",
+      "size": 16443
+    },
+    {
+      "path": "SKILLS/site-reliability-engineering-observability-specialist.md",
+      "source_blob_sha": "ec030ca000482067a26de51704d63dc68af86c19",
+      "size": 8491
+    },
+    {
+      "path": "SKILLS/software-engineering-code-quality-specialist.md",
+      "source_blob_sha": "4709c67042a2563e155bfe56d92c8f3c00556b52",
+      "size": 7543
+    },
+    {
+      "path": "SKILLS/software-testing-qa-uat-specialist.md",
+      "source_blob_sha": "3350b9f9c7a43ae1c0946fe1ccf56871ab117710",
+      "size": 8585
+    },
+    {
+      "path": "SKILLS/technical-documentation-knowledge-management-specialist.md",
+      "source_blob_sha": "a7a5fa9ccb59ef72c2e1803af8a0958378d9d521",
+      "size": 6391
+    },
+    {
+      "path": "SKILLS/technical-investigator-root-cause-analysis.md",
+      "source_blob_sha": "7696af08f674fdec01fb85743d0c9147bafb7268",
+      "size": 8562
+    },
+    {
+      "path": "SKILLS/technical-support-field-service-engineering-specialist.md",
+      "source_blob_sha": "da3bf53fe61d5242f622dd62c50db4b6eaab9c7a",
+      "size": 12981
+    },
+    {
+      "path": "SKILLS/test-data-management-specialist.md",
+      "source_blob_sha": "569b08c9005b71a5051033bc18e84153c2d7deae",
+      "size": 9888
+    },
+    {
+      "path": "SKILLS/ux-research-user-experience-design-specialist.md",
+      "source_blob_sha": "5a06c65a2964624744df1aef95e7b560b7bf0d50",
+      "size": 7522
+    }
+  ],
+  "excluded": [
+    "gold labels",
+    "scoring materials",
+    "internal worklogs",
+    "troubleshooting notes",
+    "unrelated project files"
+  ]
+}
