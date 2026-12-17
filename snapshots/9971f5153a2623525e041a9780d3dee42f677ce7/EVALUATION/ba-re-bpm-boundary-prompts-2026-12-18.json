@@ -1,0 +1,33 @@
+{
+  "suite_id": "BA-RE-BPM-BOUNDARY-2026-12-18",
+  "title": "BA vs Requirements Engineering vs BPM boundary regression",
+  "baseline_branch": "development",
+  "created_at": "2026-12-18",
+  "instructions": "Evaluator-facing prompts only. Do not include expected skill labels or scoring guidance in this file.",
+  "cases": [
+    {
+      "id": "BA-RE-016",
+      "prompt": "Kami akan memperbaiki layanan pengajuan izin internal. Tolong wawancarai perwakilan pemohon dan petugas, pahami keluhan serta tujuan bisnis, identifikasi kebutuhan dan aturan kerja yang belum terpenuhi, lalu susun beberapa opsi perubahan beserta prioritas awal. Belum perlu membuat SRS, RTM, baseline requirement, atau change-control log; keputusan solusi masih akan dibahas dengan pemilik layanan."
+    },
+    {
+      "id": "BA-RE-017",
+      "prompt": "Kebutuhan bisnis dan keputusan solusi untuk modul pengajuan cuti sudah disetujui dan dibekukan oleh pemilik proses. Tugas Anda hanya menguraikannya menjadi functional dan non-functional requirements yang atomic dan dapat diuji, memberi ID serta sumber/owner, menyusun acceptance criteria, RTM ke komponen dan test case, lalu menetapkan baseline dan prosedur change request. Jangan melakukan discovery stakeholder atau mendesain ulang proses."
+    },
+    {
+      "id": "BA-RE-018",
+      "prompt": "Untuk pengembangan portal layanan baru, lakukan discovery dengan pemilik layanan, operator, dan pengguna untuk memahami masalah, tujuan, kebutuhan, serta opsi perubahan. Setelah kebutuhan divalidasi, susun spesifikasi functional/non-functional requirements yang atomic, acceptance criteria, RTM, baseline, dan mekanisme change control. Kedua tahap tersebut termasuk dalam ruang lingkup pekerjaan."
+    },
+    {
+      "id": "BA-RE-019",
+      "prompt": "Aturan dan kebutuhan layanan pengadaan sudah disetujui. Kami hanya meminta pemetaan proses as-is/to-be dengan BPMN, analisis antrean dan rework berdasarkan data yang tersedia, rancangan penyederhanaan handoff, RACI, SOP, serta KPI proses. Tidak diminta discovery kebutuhan baru, spesifikasi sistem, RTM, atau baseline requirement."
+    },
+    {
+      "id": "BA-RE-020",
+      "prompt": "Pemilik proses sudah menyetujui perubahan alur persetujuan klaim. Pekerjaan mencakup pemodelan as-is/to-be BPMN, analisis bottleneck, desain proses target, RACI dan KPI; selain itu, perubahan sistem yang diperlukan harus diuraikan menjadi functional/non-functional requirements, acceptance criteria, RTM, baseline, serta change-control record. Tidak ada wawancara discovery untuk menemukan kebutuhan bisnis baru."
+    },
+    {
+      "id": "BA-RE-021",
+      "prompt": "Tolong bantu buat requirement untuk sistem kami agar lebih baik. Belum ada informasi tentang sistem, masalah yang terjadi, pengguna, tujuan perubahan, atau dokumen yang dibutuhkan. Apa langkah pertama yang harus dilakukan?"
+    }
+  ]
+}
